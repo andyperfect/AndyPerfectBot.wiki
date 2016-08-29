@@ -1,6 +1,7 @@
 Tasks to do - 
 
-- Make the main loop based on time rather than chat messages
-- Break out the config loading from the start method
-- Make file reading/writing methods a little more consistent
-- Fix bug where you get lots of users in a single message from twitch in the NAMES response on initial join and it's not parsing correctly
+- Create database on startup if it doesn't already exist
+- Transition database to a "per channel" setup so the bot can be active in multiple channels at once
+  - Track user data per channel. Global stats should also be available with the right SQL query
+- Create the ability to create new commands from the config
+- Expand the UI to include the ability to change the config there.
